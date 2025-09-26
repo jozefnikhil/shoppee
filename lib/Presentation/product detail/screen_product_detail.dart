@@ -79,10 +79,9 @@ class _ScreenProductDetailState extends State<ScreenProductDetail> {
                         width: double.infinity,
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(12),
-
                           image: DecorationImage(
                             image: NetworkImage(state.productdetails!.image!),
-                            fit: BoxFit.cover,
+                            fit: BoxFit.contain,
                           ),
                         ),
                       ),
@@ -94,7 +93,8 @@ class _ScreenProductDetailState extends State<ScreenProductDetail> {
                     ),
                     SizedBox(height: 30),
                     Text16Normal(
-                      text: state.productdetails!.description!,
+                      text:
+                          state.productdetails?.description ?? "No description",
                       textAlign: TextAlign.start,
                       lines: 8,
                     ),
